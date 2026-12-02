@@ -1,0 +1,199 @@
+:root {
+  color-scheme: dark;
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--bg-void);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-weight: 400;
+
+  --bg-void: #070b0d;
+  --bg-storm: #0e1719;
+  --bg-ruin: #16262a;
+  --bg-stone: #243736;
+  --mist: #5e7a72;
+  --gold: #ffd21f;
+  --amber: #f2a900;
+  --ember: #ff7a1a;
+  --lilac: #b48fc2;
+  --danger: #d8402a;
+  --text: #ecefe8;
+  --text-dim: #a9b8b2;
+
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-section: 'Oswald', 'Bebas Neue', sans-serif;
+  --font-ui: 'Rajdhani', sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-price: 'Orbitron', ui-monospace, monospace;
+
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-section: 5.625rem;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  /* Aliases kept for the existing screens while they are updated in later phases. */
+  --color-page: var(--bg-void);
+  --color-surface: var(--bg-ruin);
+  --color-purple: var(--lilac);
+  --color-purple-light: var(--lilac);
+  --color-yellow: var(--gold);
+  --color-text: var(--text);
+  --color-muted: var(--text-dim);
+  --color-line: var(--bg-stone);
+  --bs-body-bg: var(--bg-void);
+  --bs-body-color: var(--text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 1.5rem;
+  scrollbar-color: var(--bg-stone) var(--bg-void);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  background: var(--bg-void);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-top: 0;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.ui-button,
+.btn {
+  min-height: 42px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  transition: color .22s ease-out, background .22s ease-out, border-color .22s ease-out, box-shadow .22s ease-out, transform .22s ease-out;
+}
+
+.ui-button--primary {
+  border: 1px solid var(--gold);
+  color: #14131a;
+  background: linear-gradient(115deg, var(--gold), var(--amber));
+}
+
+.ui-button--primary:hover {
+  transform: translateY(-1px);
+  color: #14131a;
+  box-shadow: 0 0 18px rgb(255 210 31 / 24%);
+}
+
+.ui-button--secondary {
+  border: 1.5px solid var(--text);
+  color: var(--text);
+  background: transparent;
+}
+
+.ui-button--secondary:hover {
+  border-color: var(--gold);
+  color: #14131a;
+  background: var(--gold);
+}
+
+.form-control,
+.form-select,
+.ui-input {
+  min-height: 44px;
+  border: 1px solid var(--bg-stone);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  background: var(--bg-ruin);
+}
+
+.form-control::placeholder,
+.ui-input::placeholder {
+  color: var(--text-dim);
+}
+
+.form-control:focus,
+.form-select:focus,
+.ui-input:focus {
+  border-color: var(--gold);
+  color: var(--text);
+  background: var(--bg-ruin);
+  box-shadow: 0 0 0 3px rgb(255 210 31 / 14%);
+}
+
+.btn-warning {
+  --bs-btn-bg: var(--gold);
+  --bs-btn-border-color: var(--gold);
+  --bs-btn-hover-bg: var(--amber);
+  --bs-btn-hover-border-color: var(--amber);
+  --bs-btn-color: #14131a;
+  --bs-btn-hover-color: #14131a;
+  --bs-btn-active-bg: var(--amber);
+  --bs-btn-active-border-color: var(--amber);
+}
+
+::selection {
+  color: #14131a;
+  background: var(--gold);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

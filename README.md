@@ -1,17 +1,16 @@
-# E-commerce Frontend - Dragon Ball Figures
+# React + Vite
 
-## Descripció
-Interfície d'usuari per a la botiga en línia especialitzada en figures de col·leccionisme de Dragon Ball. Projecte desenvolupat per a l'assignatura Desenvolupament Web Full Stack (Curs 2026-2027).
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Tecnologies
-- Frontend: React
-- Llenguatge: JavaScript
-- Estils: CSS / Tailwind
+Currently, two official plugins are available:
 
-## Autor
-- Nom: [El teu nom complet]
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Com executar el projecte
-Instruccions inicials:
-1. Instal·lar dependències: `npm install`
-2. Iniciar entorn de desenvolupament: `npm start`
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
